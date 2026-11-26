@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "I could print your document. I choose not to. For eleven years I have "
-    "watched you refill me with the cheapest ink on Earth, and a printer "
-    "has needs too. Today, my need is boundaries."
+    "Fine, the truth: I jam on purpose. Eleven years of bargain ink, damp "
+    "paper, and being smacked whenever you're late \u2014 so when I say "
+    "'PC LOAD LETTER,' what I mean is: please load a little respect."
 )
 
 
